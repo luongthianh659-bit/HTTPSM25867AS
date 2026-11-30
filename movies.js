@@ -115,11 +115,6 @@ window.PLAYLISTS = [
 	          title: "Kẻ cắp Mặt Trăng 3",
 		      link: "https://www.bilibili.tv/vi/video/2009755442?bstar_from=bstar-web.homepage.recommend.all",
 		      cover: "https://image.tmdb.org/t/p/original/kVfJLQam4Bpi2kTp7kSetedviIP.jpg"
-	        },
-	        {
-	          title: "Kẻ cắp Mặt Trăng 4",
-		      link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
-		      cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
 			}
 		  ]
 		}
