@@ -1,0 +1,127 @@
+// Danh sách phát: mỗi danh sách có tên + các phim (link video + ảnh bìa).
+// - Thêm phim:          thêm một khối { title, link, cover } vào "movies" của danh sách.
+// - Thêm danh sách mới: thêm một khối { name, movies: [ ... ] } vào mảng PLAYLISTS.
+// Nhớ dấu phẩy giữa các khối. Trang tự tạo ô và tiêu đề tương ứng.
+window.PLAYLISTS = [
+  {
+    name: "Danh sách 1",
+    movies: [
+      {
+        title: "Video Flow lạc trôi",
+        link:  "https://www.bilibili.tv/vi/video/4795077277390848?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://cdn2.tuoitre.vn/471584752817336320/2025/3/8/48062250210926114562389572513957231361127972n-17414036866401649861784.jpg"
+	 },
+	  {
+	    title: "video mèo mập 10 mạng",
+		link: "https://www.bilibili.tv/en/video/4795275456157184?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://c8.alamy.com/comp/2Y764B9/10-lives-2024-directed-by-mark-koetsier-and-christopher-jenkins-credit-gfm-animation-netflix-animation-album-2Y764B9.jpg"
+	 },
+	  {
+	    title: "video 3",
+		link: "https://www.bilibili.tv/vi/video/4787314292430336?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://cinematone.info/public/poster_003/210513092432_wish_dragon_hFyZs.jpg"
+      }
+    ]
+  },
+  {
+    name: "Draemon MOVIE",
+    movies: [
+      {
+        title: "Video 40",
+        link:  "https://www.bilibili.tv/vi/video/2045478030?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://cdn.myanimelist.net/images/anime/1358/104464l.webp"
+      },
+	  {
+        title: "Video 34",
+        link:  "https://www.bilibili.tv/vi/video/4792492893016576?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://cdn.elle.vn/t2Msi8k-FAWGSIwoy2HAbkz2u6UWe9ZCULwVMhPrnp8/rs:fit:1024:0/sharpen:0.5/quality:82/2024/04/15/582034/poster-phim-dien-anh-doraemon-43-scaled.jpg@webp"
+	  },
+	  {
+	    title: "Video 30",
+		link: "https://www.bilibili.tv/vi/video/4800726506805760?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://bizweb.dktcdn.net/thumb/1024x1024/100/576/749/products/2cf02882-896e-4ad7-8f45-51c2e6ff77e8.jpg?v=1772442412947"
+	  },
+	  {
+	    title: "Video 32",
+		link: "https://www.bilibili.tv/en/video/4799912321227264?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://i.pinimg.com/736x/24/f9/3d/24f93d25dabb354fbb2029a7bc2963e0.jpg"
+	   },
+	  {
+	    title: "video 38",
+		link: "https://www.bilibili.tv/en/video/2043241304?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://i.pinimg.com/564x/de/c2/7e/dec27e07bfc24e8896702bd5126999b5.jpg"
+	  },
+	  {
+	    title: "video 44",
+		link: "https://www.bilibili.tv/en/video/4801271598553600?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://m.media-amazon.com/images/M/MV5BMTAwMDllODMtMmIxNC00OGQ2LTg2YjgtNDRkNTRlMjc2OGM1XkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+	 },
+	  {
+	    title: "video 45",
+		link: "https://www.bilibili.tv/en/video/4800927214607360?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://cdn.elle.vn/i1W44N-umK2WXGWzBbv9CT-WNrX8BYe2sGSKOmAIoJM/rs:fit:1024:0/sharpen:0.5/quality:82/2026/04/15/Doraemon-Nobita-va-lau-dai-duoi-day-bien-Poster-ELLE.jpg@webp"
+	 },
+	  {
+	    title: "video 27",
+		link: "https://www.bilibili.tv/en/video/4789767404782592?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://m.media-amazon.com/images/M/MV5BNDM2ZjM4MDMtNmM4NS00MTA5LWJkZTMtMzYyOGI1Nzc1NmRiXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg"
+	 },
+	  {
+	    title: "video 39",
+		link: "https://www.bilibili.tv/en/video/4792188084162560?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://i.pinimg.com/736x/22/d9/89/22d989f9decd478a5fac745e13bdd30c.jpg"
+	 },
+	  {
+	    title: "video 22",
+		link: "https://www.bilibili.tv/en/video/2045525966?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://image.tmdb.org/t/p/original/g9YgnnbSLoeF0em5SWeEcrEYFVX.jpg"
+	 },
+	  {
+	    title: "video 24",
+		link: "https://www.bilibili.tv/en/video/4798373627959296?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://cdn.myanimelist.net/images/anime/1608/133751l.jpg"
+      }
+    ]
+   },
+  {
+	name: "Phim điện ảnh",
+    movies: [
+      {
+        title: "RIO 1",
+        link:  "https://www.bilibili.tv/en/video/4799290147347456?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://lasttimeisawdotcom.wordpress.com/wp-content/uploads/2011/04/rio_25e525a5258725e925b925a625e52598258925e525b925b425e5258d258e25282011252922.jpg?w=800"
+      },
+	  {
+        title: "RIO 2",
+        link:  "https://www.bilibili.tv/en/video/2046182708?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://m.media-amazon.com/images/M/MV5BMTgzMDczMDYzNl5BMl5BanBnXkFtZTgwMzk2MDIwMTE@._V1_FMjpg_UX1000_.jpg"
+       }
+	  ]
+     },
+    {
+		name: "Minions Kẻ cắp Mặt Trăng",
+		movies:[
+		  {
+			 title: "Kẻ cắp Mặt Trăng 1",
+			 link: "https://www.bilibili.tv/vi/video/2001682952?bstar_from=bstar-web.homepage.recommend.all",
+			 cover: "http://www.impawards.com/2010/posters/despicable_me_ver11.jpg"
+			},
+	        {
+	          title: "Kẻ cắp Mặt Trăng 2",
+		      link: "https://www.bilibili.tv/vi/video/2045988877?bstar_from=bstar-web.homepage.recommend.all",
+		      cover: "http://www.impawards.com/2010/posters/despicable_me_ver8.jpg"
+            },
+	        {
+	          title: "Kẻ cắp Mặt Trăng 3",
+		      link: "https://www.bilibili.tv/vi/video/2009755442?bstar_from=bstar-web.homepage.recommend.all",
+		      cover: "https://image.tmdb.org/t/p/original/kVfJLQam4Bpi2kTp7kSetedviIP.jpg"
+		    },
+	        {
+	          title: "Kẻ cắp Mặt Trăng 4",
+		      link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
+		      cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
+			}
+		  ]
+		}
+	 ];
+	  
