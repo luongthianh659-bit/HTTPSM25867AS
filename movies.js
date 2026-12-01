@@ -27,7 +27,7 @@ window.PLAYLISTS = [
 	    cover: "https://image.tmdb.org/t/p/original/cm4G0QANou7VHutQ0kYWctsU3el.jpg"
 	  },
 	   {
-	    title: "video 3",
+	    title: "chú khủng long xanh lè",
 	    link: "https://www.bilibili.tv/vi/video/4798428627474432?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://phimimg.com/upload/vod/20231021-1/9563f95f994e0d33d8b003346f274557.jpg"
       }
