@@ -25,11 +25,6 @@ window.PLAYLISTS = [
 	    title: "Mèo Béo Siêu Đẳng (Lồng Tiếng)",
 		link: "https://www.bilibili.tv/vi/video/4792345287069696?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://image.tmdb.org/t/p/original/cm4G0QANou7VHutQ0kYWctsU3el.jpg"
-	  },
-	   {
-	    title: "Chú Khủng Long Tốt Bụng (The Good Dinosaur) - Lồng Tiếng",
-	    link: "https://www.bilibili.tv/vi/video/4798428627474432?bstar_from=bstar-web.homepage.recommend.all",
-	    cover: ""
       }
     ]
   },
