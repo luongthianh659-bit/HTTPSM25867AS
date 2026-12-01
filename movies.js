@@ -29,7 +29,7 @@ window.PLAYLISTS = [
 	   {
 	    title: "Chú Khủng Long Tốt Bụng (The Good Dinosaur) - Lồng Tiếng",
 	    link: "https://www.bilibili.tv/vi/video/4798428627474432?bstar_from=bstar-web.homepage.recommend.all",
-	    cover: "https://phimimg.com/upload/vod/20231021-1/9563f95f994e0d33d8b003346f274557.jpg"
+	    cover: ""
       }
     ]
   },
