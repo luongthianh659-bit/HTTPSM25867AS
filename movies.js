@@ -17,9 +17,14 @@ window.PLAYLISTS = [
 		cover: "https://c8.alamy.com/comp/2Y764B9/10-lives-2024-directed-by-mark-koetsier-and-christopher-jenkins-credit-gfm-animation-netflix-animation-album-2Y764B9.jpg"
 	 },
 	  {
-	    title: "video 3",
+	    title: "thần long",
 		link: "https://www.bilibili.tv/vi/video/4787314292430336?bstar_from=bstar-web.homepage.recommend.all",
 		cover: "https://cinematone.info/public/poster_003/210513092432_wish_dragon_hFyZs.jpg"
+	  },
+	   {
+	    title: "Mèo Béo Siêu Đẳng (Lồng Tiếng)",
+		link: "https://www.bilibili.tv/vi/video/4792345287069696?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/cm4G0QANou7VHutQ0kYWctsU3el.jpg"
       }
     ]
   },
