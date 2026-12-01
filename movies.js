@@ -100,6 +100,11 @@ window.PLAYLISTS = [
 	    title: "Đẳng Cấp Thú Cưng 1",
 	    link: "https://www.bilibili.tv/vi/video/4787315997022720?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://image.tmdb.org/t/p/original/ht4Xk1go0LijfsE6ZJ3IaDjvStj.jpg"
+	   },
+	   {
+	    title: "Đẳng Cấp Thú Cưng 2",
+	    link: "https://www.bilibili.tv/vi/video/4787316692359680?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg"
        }
 	  ]
      },
