@@ -30,6 +30,21 @@ window.PLAYLISTS = [
 	    title: "chú khủng long xanh lè",
 	    link: "https://www.bilibili.tv/vi/video/4798428627474432?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://phimimg.com/upload/vod/20231021-1/9563f95f994e0d33d8b003346f274557.jpg"
+	  },
+	   {
+	    title: "2 chú mèo siêu quậy",
+	    link: "https://www.bilibili.tv/vi/video/2048508781?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/fAvj8zE6imJRQDXSoAAnQbWdMmU.jpg"
+	  },
+	   {
+	    title: "Biệt Đội Cánh Cụt Vùng Madagascar",
+	    link: "https://www.bilibili.tv/vi/video/2048962086?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/lWCkkIEXvchpiOGFJe1YsHPb9Ts.jpg"
+	  },
+	   {
+	    title: "Hổ Cánh Cụt Và Biệt Đội Rừng Xanh 2",
+		link: "https://www.bilibili.tv/vi/video/4798951262788608?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "https://phimimg.com/upload/vod/20250527-1/6711988320dce1f643eb90443a4ef499.jpg"
       }
     ]
   },
