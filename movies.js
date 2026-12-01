@@ -95,6 +95,11 @@ window.PLAYLISTS = [
         title: "RIO 2",
         link:  "https://www.bilibili.tv/en/video/2046182708?bstar_from=bstar-web.homepage.recommend.all",
         cover: "https://m.media-amazon.com/images/M/MV5BMTgzMDczMDYzNl5BMl5BanBnXkFtZTgwMzk2MDIwMTE@._V1_FMjpg_UX1000_.jpg",
+	  },
+	  {
+	    title: "Đẳng Cấp Thú Cưng 1",
+	    link: "https://www.bilibili.tv/vi/video/4787315997022720?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/ht4Xk1go0LijfsE6ZJ3IaDjvStj.jpg"
        }
 	  ]
      },
