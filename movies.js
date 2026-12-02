@@ -170,7 +170,7 @@ window.PLAYLISTS = [
 		},
 	   {
 	      name: "Phim có người có thể không phù hợp với trẻ em",
-		  movie:[
+		  movies:[
 		    {
 	           title: "Minecraft",
 		       link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
