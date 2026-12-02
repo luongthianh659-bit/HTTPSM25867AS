@@ -130,6 +130,11 @@ window.PLAYLISTS = [
 	    title: "Đẳng Cấp Thú Cưng 2",
 	    link: "https://www.bilibili.tv/vi/video/4787316692359680?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://image.tmdb.org/t/p/original/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg"
+	   },
+	    {
+	    title: "nhóc trùm 1",
+		link: "https://b.cdnx1.tech/playlists/vs_19841/clean.m3u8?v=1789486514",
+		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg"
        }
 	  ]
      },
