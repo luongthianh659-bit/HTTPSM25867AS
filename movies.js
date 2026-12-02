@@ -166,17 +166,17 @@ window.PLAYLISTS = [
 		      link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
 		      cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
 			}
-		  ]
-		},
-	   {
-	      name: "Phim có người có thể không phù hợp với trẻ em",
-		  movies:[
-		    {
-	           title: "Minecraft",
-		       link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
-		       cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg"
-			 }
 		   ]
-	     }
-	   ];
+		  },
+	     {
+	        name: "Phim có người có thể không phù hợp với trẻ em",
+		    movies:[
+		      {
+	             title: "Minecraft",
+		         link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
+		         cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg"
+			   }
+		      ]
+	         }
+	       ];
 	  
