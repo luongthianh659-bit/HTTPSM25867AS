@@ -135,6 +135,11 @@ window.PLAYLISTS = [
 	    title: "nhóc trùm 1",
 		link: "https://b.cdnx1.tech/playlists/vs_19841/clean.m3u8?v=1789486514",
 		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg"
+	   },
+	    {
+	     title: "video 3",
+		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
+		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg"
        }
 	  ]
      },
