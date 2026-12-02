@@ -138,7 +138,7 @@ window.PLAYLISTS = [
 	   },
 	    {
 	     title: "nhóc trùm 2",
-		 link: "https://www.bilibili.tv/vi/video/4801822945319936?bstar_from=bstar-web.homepage.recommend.all",
+		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
 		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg"
        }
 	  ]
