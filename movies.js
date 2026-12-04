@@ -212,9 +212,10 @@ window.PLAYLISTS = [
                     cover: "https://image.tmdb.org/t/p/original/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
                     episodes: [
                      "https://b.cdnx1.tech/playlists/vs_119511/clean.m3u8?v=1789856748",
-                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838",
-			   }
-		      ]
-	         }
-	       ];
-	  
+                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838"
+					]
+			    }
+		       ]
+	          }
+	        ];
+	   
