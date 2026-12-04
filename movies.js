@@ -212,7 +212,14 @@ window.PLAYLISTS = [
                     cover: "https://image.tmdb.org/t/p/original/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
                     episodes: [
                      "https://b.cdnx1.tech/playlists/vs_119511/clean.m3u8?v=1789856748",
-                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838"
+                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838",
+					 "https://b.cdnx1.tech/playlists/vs_119514/clean.m3u8?v=1789856875",
+					 "https://b.cdnx1.tech/playlists/vs_119516/clean.m3u8?v=1789856976",
+					 "https://b.cdnx1.tech/playlists/vs_119517/clean.m3u8?v=1789856969",
+					 "https://b.cdnx1.tech/playlists/vs_119519/clean.m3u8?v=1789856992",
+					 "https://b.cdnx1.tech/playlists/vs_119521/clean.m3u8?v=1789857649",
+					 "https://b.cdnx1.tech/playlists/vs_119523/clean.m3u8?v=1789857029",
+					 "https://b.cdnx1.tech/playlists/vs_119525/clean.m3u8?v=1789856676"
 					]
 			    }
 		       ]
