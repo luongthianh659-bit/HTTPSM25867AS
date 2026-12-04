@@ -93,7 +93,7 @@ window.PLAYLISTS = [
 	 },
 	  {
 	    title: "video 39",
-		link: "https://www.bilibili.tv/en/video/4792188084162560?bstar_from=bstar-web.homepage.recommend.all",
+		link: "https://b.cdnx1.tech/playlists/vs_120520/clean.m3u8?v=1789858654",
 		cover: "https://i.pinimg.com/736x/22/d9/89/22d989f9decd478a5fac745e13bdd30c.jpg"
 	 },
 	  {
