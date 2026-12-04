@@ -204,12 +204,15 @@ window.PLAYLISTS = [
 			   }
 			  ]
 		     },
-	        {			   
-               title: "Tên phim bộ",
-               cover: "https://...jpg",
-               episodes: [
-                 "https://.../tap1.m3u8",
-                 "https://.../tap2.m3u8",
+	        {		
+				name: "Anime tiếng Việt & Vietsub",
+				movies:[
+				  {
+                    title: "Thương Lan Quyết (Bản Hoạt Hình) (Phần 1)",
+                    cover: "https://image.tmdb.org/t/p/original/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
+                    episodes: [
+                     "https://.../tap1.m3u8",
+                     "https://.../tap2.m3u8",
 			   }
 		      ]
 	         }
