@@ -169,12 +169,17 @@ window.PLAYLISTS = [
 		   ]
 		  },
 	     {
-	        name: "Phim có người có thể không phù hợp với trẻ em",
+	        name: "Phim Chiếu rạp",
 		    movies:[
 		      {
 	             title: "Minecraft",
 		         link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
 		         cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg"
+			  },
+	           {
+	             title: "bí đau luyện rồng",
+		         link: "https://b.cdnx1.tech/playlists/vs_230127/clean.m3u8?v=1789966341",
+		         cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg"
 			   }
 		      ]
 	         }
