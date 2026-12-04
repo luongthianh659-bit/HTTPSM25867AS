@@ -180,6 +180,11 @@ window.PLAYLISTS = [
 	             title: "bí đau luyện rồng",
 		         link: "https://b.cdnx1.tech/playlists/vs_230127/clean.m3u8?v=1789966341",
 		         cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg"
+			  },
+	           {
+	             title: "Cô Bé Chiến Binh",
+		         link: "https://b.cdnx1.tech/playlists/vs_136427/clean.m3u8?v=1790058807",
+		         cover: "https://image.tmdb.org/t/p/original/tpZdjnoJ6Z3NsSxI6HjAIggrcEv.jpg"
 			   }
 		      ]
 	         }
