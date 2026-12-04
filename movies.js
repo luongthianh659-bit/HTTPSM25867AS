@@ -202,6 +202,15 @@ window.PLAYLISTS = [
 		         link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
 		         cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg"
 			   }
+			  ]
+		     },
+	        {			   
+               title: "Tên phim bộ",
+               cover: "https://...jpg",
+               episodes: [
+                 "https://.../tap1.m3u8",
+                 "https://.../tap2.m3u8",
+			   }
 		      ]
 	         }
 	       ];
