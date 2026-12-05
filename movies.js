@@ -235,7 +235,22 @@ window.PLAYLISTS = [
 					 "https://b.cdnx1.tech/playlists/vs_119550/clean.m3u8?v=1789856818",//22
 					 "https://b.cdnx1.tech/playlists/vs_119552/clean.m3u8?v=1789856936",//23
 					 "https://b.cdnx1.tech/playlists/vs_119553/clean.m3u8?v=1789856890"//24
-					 
+				 },
+				  {
+				    title: "Kubo Không Để Tôi Vô Hình",
+                    cover: "https://image.tmdb.org/t/p/original/kQBRkfuByQVww9R51SeGsgDOIat.jpg",
+                    episodes: [
+					 "https://b.cdnx1.tech/playlists/vs_180428/clean.m3u8?v=1790126692",//1
+					 "https://b.cdnx1.tech/playlists/vs_180429/clean.m3u8?v=1790126741",//2
+					 "https://b.cdnx1.tech/playlists/vs_180430/clean.m3u8?v=1790126786",//3
+					 "https://b.cdnx1.tech/playlists/vs_180431/clean.m3u8?v=1790126803",//4
+					 "https://b.cdnx1.tech/playlists/vs_180432/clean.m3u8?v=1790126820",//5
+					 "https://b.cdnx1.tech/playlists/vs_180433/clean.m3u8?v=1790126864",//6
+					 "https://b.cdnx1.tech/playlists/vs_180434/clean.m3u8?v=1790126892",//7
+					 "https://b.cdnx1.tech/playlists/vs_180435/clean.m3u8?v=1789906585",//8
+					 "https://b.cdnx1.tech/playlists/vs_180436/clean.m3u8?v=1790126929",//9
+					 "https://b.cdnx1.tech/playlists/vs_180437/clean.m3u8?v=1790126960",//10
+						
 					]
 			    }
 		       ]
