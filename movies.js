@@ -235,8 +235,8 @@ window.PLAYLISTS = [
 					 "https://b.cdnx1.tech/playlists/vs_119550/clean.m3u8?v=1789856818",//22
 					 "https://b.cdnx1.tech/playlists/vs_119552/clean.m3u8?v=1789856936",//23
 					 "https://b.cdnx1.tech/playlists/vs_119553/clean.m3u8?v=1789856890"//24
-				 },
-				  {
+				},
+				 {
 				    title: "Kubo Không Để Tôi Vô Hình",
                     cover: "https://image.tmdb.org/t/p/original/kQBRkfuByQVww9R51SeGsgDOIat.jpg",
                     episodes: [
