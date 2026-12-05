@@ -219,7 +219,9 @@ window.PLAYLISTS = [
 					 "https://b.cdnx1.tech/playlists/vs_119519/clean.m3u8?v=1789856992",
 					 "https://b.cdnx1.tech/playlists/vs_119521/clean.m3u8?v=1789857649",
 					 "https://b.cdnx1.tech/playlists/vs_119523/clean.m3u8?v=1789857029",
-					 "https://b.cdnx1.tech/playlists/vs_119525/clean.m3u8?v=1789856676"
+					 "https://b.cdnx1.tech/playlists/vs_119525/clean.m3u8?v=1789856676",
+					 "https://b.cdnx1.tech/playlists/vs_119527/clean.m3u8?v=1789856706",
+					 "https://b.cdnx1.tech/playlists/vs_119530/clean.m3u8?v=1789856790"
 					]
 			    }
 		       ]
