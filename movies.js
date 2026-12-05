@@ -210,6 +210,7 @@ window.PLAYLISTS = [
 				  {
                     title: "Thương Lan Quyết (Bản Hoạt Hình) (Phần 1)",
                     cover: "https://image.tmdb.org/t/p/original/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
+					embed: true,
                     episodes: [
                      "https://b.cdnx1.tech/playlists/vs_119511/clean.m3u8?v=1789856748",//1
                      "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838",//2
@@ -240,6 +241,7 @@ window.PLAYLISTS = [
 				 {
 				    title: "Kubo Không Để Tôi Vô Hình",
                     cover: "https://image.tmdb.org/t/p/original/kQBRkfuByQVww9R51SeGsgDOIat.jpg",
+					embed: true,
                     episodes: [
 					 "https://b.cdnx1.tech/playlists/vs_180428/clean.m3u8?v=1790126692",//1
 					 "https://b.cdnx1.tech/playlists/vs_180429/clean.m3u8?v=1790126741",//2
