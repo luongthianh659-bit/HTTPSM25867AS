@@ -211,17 +211,31 @@ window.PLAYLISTS = [
                     title: "Thương Lan Quyết (Bản Hoạt Hình) (Phần 1)",
                     cover: "https://image.tmdb.org/t/p/original/uhCIj0iesocqokUK3YZGphIfG1A.jpg",
                     episodes: [
-                     "https://b.cdnx1.tech/playlists/vs_119511/clean.m3u8?v=1789856748",
-                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838",
-					 "https://b.cdnx1.tech/playlists/vs_119514/clean.m3u8?v=1789856875",
-					 "https://b.cdnx1.tech/playlists/vs_119516/clean.m3u8?v=1789856976",
-					 "https://b.cdnx1.tech/playlists/vs_119517/clean.m3u8?v=1789856969",
-					 "https://b.cdnx1.tech/playlists/vs_119519/clean.m3u8?v=1789856992",
-					 "https://b.cdnx1.tech/playlists/vs_119521/clean.m3u8?v=1789857649",
-					 "https://b.cdnx1.tech/playlists/vs_119523/clean.m3u8?v=1789857029",
-					 "https://b.cdnx1.tech/playlists/vs_119525/clean.m3u8?v=1789856676",
-					 "https://b.cdnx1.tech/playlists/vs_119527/clean.m3u8?v=1789856706",
-					 "https://b.cdnx1.tech/playlists/vs_119530/clean.m3u8?v=1789856790"
+                     "https://b.cdnx1.tech/playlists/vs_119511/clean.m3u8?v=1789856748",//1
+                     "https://b.cdnx1.tech/playlists/vs_119512/clean.m3u8?v=1789856838",//2
+					 "https://b.cdnx1.tech/playlists/vs_119514/clean.m3u8?v=1789856875",//3
+					 "https://b.cdnx1.tech/playlists/vs_119516/clean.m3u8?v=1789856976",//4
+					 "https://b.cdnx1.tech/playlists/vs_119517/clean.m3u8?v=1789856969",//5
+					 "https://b.cdnx1.tech/playlists/vs_119519/clean.m3u8?v=1789856992",//6
+					 "https://b.cdnx1.tech/playlists/vs_119521/clean.m3u8?v=1789857649",//7
+					 "https://b.cdnx1.tech/playlists/vs_119523/clean.m3u8?v=1789857029",//8
+					 "https://b.cdnx1.tech/playlists/vs_119525/clean.m3u8?v=1789856676",//9
+					 "https://b.cdnx1.tech/playlists/vs_119527/clean.m3u8?v=1789856706",//10
+					 "https://b.cdnx1.tech/playlists/vs_119530/clean.m3u8?v=1789856790",//11
+					 "https://b.cdnx1.tech/playlists/vs_119532/clean.m3u8?v=1789856846",//12
+					 "https://b.cdnx1.tech/playlists/vs_119533/clean.m3u8?v=1789856932",//13
+					 "https://b.cdnx1.tech/playlists/vs_119534/clean.m3u8?v=1789856935",//14
+					 "https://b.cdnx1.tech/playlists/vs_119537/clean.m3u8?v=1789856943",//15
+					 "https://b.cdnx1.tech/playlists/vs_119539/clean.m3u8?v=1789856971",//16
+					 "https://b.cdnx1.tech/playlists/vs_119540/clean.m3u8?v=1789856979",//17
+					 "https://b.cdnx1.tech/playlists/vs_119543/clean.m3u8?v=1789857031",//18
+					 "https://b.cdnx1.tech/playlists/vs_119545/clean.m3u8?v=1789856693",//19
+					 "https://b.cdnx1.tech/playlists/vs_119547/clean.m3u8?v=1789856700",//20
+					 "https://b.cdnx1.tech/playlists/vs_119548/clean.m3u8?v=1789856719",//21
+					 "https://b.cdnx1.tech/playlists/vs_119550/clean.m3u8?v=1789856818",//22
+					 "https://b.cdnx1.tech/playlists/vs_119552/clean.m3u8?v=1789856936",//23
+					 "https://b.cdnx1.tech/playlists/vs_119553/clean.m3u8?v=1789856890"//24
+					 
 					]
 			    }
 		       ]
