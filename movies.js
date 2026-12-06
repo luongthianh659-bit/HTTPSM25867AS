@@ -262,42 +262,23 @@ window.PLAYLISTS = [
 					 "https://b.cdnx1.tech/playlists/vs_180438/clean.m3u8?v=1790127014",//11
 					 "https://b.cdnx1.tech/playlists/vs_180439/clean.m3u8?v=1790127026"//12
 					 ]
-			    },
-				 {
-					title: "Nữ Phản Diện Được Hoàng Tử Nước Láng Giềng Yêu Mến",
-                    cover: "https://static.fdrive.vip/storage/images/nu-phan-dien-duoc-hoang-tu-nuoc-lang-gieng-yeu-men-thumbnail-wcplyJ.webp",
-					embed: true,
-                    episodes: [	
-					 "https://s6.kkphimplayer6.com/20260114/vrELMhJy/3500kb/hls/index.m3u8",//1
-					 "https://s6.kkphimplayer6.com/20260119/F0Fbb3q2/3500kb/hls/index.m3u8",//2
-					 "https://s6.kkphimplayer6.com/20260126/nn4j5woH/3500kb/hls/index.m3u8",//3
-					 "https://s6.kkphimplayer6.com/20260202/n7nmyFoe/3500kb/hls/index.m3u8",//4
-					 "https://s6.kkphimplayer6.com/20260209/twayBc1E/3500kb/hls/index.m3u8",//5
-					 "https://s6.kkphimplayer6.com/20260219/BBefkg23/3500kb/hls/index.m3u8",//6
-					 "https://s6.kkphimplayer6.com/20260223/SJ5Idpli/3500kb/hls/index.m3u8",//7
-					 "https://s6.kkphimplayer6.com/20260303/Pctm1GFf/3500kb/hls/index.m3u8",//8
-					 "https://s6.kkphimplayer6.com/20260311/M1C9Z1r4/3500kb/hls/index.m3u8",//9
-					 "https://s6.kkphimplayer6.com/20260316/5xAAt0cT/3500kb/hls/index.m3u8",//10
-					 "https://s6.kkphimplayer6.com/20260323/zDg9lG6G/3500kb/hls/index.m3u8",//11
-					 "https://s6.kkphimplayer6.com/20260330/tmCAms9a/3500kb/hls/index.m3u8"//12
-					 ]
 				 },
 				  {
 					title: "Kotaro sống một mình",
-                    cover: "https://static.fdrive.vip/storage/images/kotaro-song-mot-minh-thumbnail-UAruB6.webp",
+                    cover: "https://m.media-amazon.com/images/M/MV5BOWViYWUzNWQtZjQ0OC00MjU5LTg1YjAtZjI0OGYxMmI4OTAyXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
 					embed: true,
                     episodes: [	
-					 "https://s6.kkphimplayer6.com/20260125/FIU3fFAH/3500kb/hls/index.m3u8",//1
-					 "https://s6.kkphimplayer6.com/20260125/wxkPp9zg/3500kb/hls/index.m3u8",//2
-					 "https://s6.kkphimplayer6.com/20260125/uQ4MKTqk/3500kb/hls/index.m3u8",//3
-					 "https://s6.kkphimplayer6.com/20260125/e1bpUY7O/3500kb/hls/index.m3u8",//4
-					 "https://s6.kkphimplayer6.com/20260125/hqd4JMpe/3500kb/hls/index.m3u8",//5
-					 "https://s6.kkphimplayer6.com/20260125/3bqzTLfQ/3500kb/hls/index.m3u8",//6
-					 "https://s6.kkphimplayer6.com/20260125/qFVlt7ii/3500kb/hls/index.m3u8",//7
-					 "https://s6.kkphimplayer6.com/20260125/BghRUCc7/3500kb/hls/index.m3u8",//8
-					 "https://s6.kkphimplayer6.com/20260125/FCMtEuwH/3500kb/hls/index.m3u8",//9
-					 "https://s6.kkphimplayer6.com/20260125/wTOUYBDw/3500kb/hls/index.m3u8"//10
-						
+					"https://b.cdnx1.tech/playlists/vs_107770/clean.m3u8?v=1789836756",//1
+					"https://b.cdnx1.tech/playlists/vs_107774/clean.m3u8?v=1789836840",//2
+					"https://b.cdnx1.tech/playlists/vs_107777/clean.m3u8?v=1789836941",//3
+					"https://b.cdnx1.tech/playlists/vs_107781/clean.m3u8?v=1789837047",//4
+					"https://b.cdnx1.tech/playlists/vs_107784/clean.m3u8?v=1789836513",//5
+					"https://b.cdnx1.tech/playlists/vs_107787/clean.m3u8?v=1789836622",//6
+				    "https://b.cdnx1.tech/playlists/vs_107790/clean.m3u8?v=1789836759",//7
+					"https://b.cdnx1.tech/playlists/vs_107794/clean.m3u8?v=1789836870",//8
+					"https://b.cdnx1.tech/playlists/vs_107796/clean.m3u8?v=1789836944",//9
+					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022"//10
+												
 					]
 			    }
 		       ]
