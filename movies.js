@@ -268,7 +268,18 @@ window.PLAYLISTS = [
                     cover: "https://static.fdrive.vip/storage/images/nu-phan-dien-duoc-hoang-tu-nuoc-lang-gieng-yeu-men-thumbnail-wcplyJ.webp",
 					embed: true,
                     episodes: [	
-					 "https://s6.kkphimplayer6.com/20260114/vrELMhJy/3500kb/hls/index.m3u8"//1
+					 "https://s6.kkphimplayer6.com/20260114/vrELMhJy/3500kb/hls/index.m3u8",//1
+					 "https://s6.kkphimplayer6.com/20260119/F0Fbb3q2/3500kb/hls/index.m3u8",//2
+					 "https://s6.kkphimplayer6.com/20260126/nn4j5woH/3500kb/hls/index.m3u8",//3
+					 "https://s6.kkphimplayer6.com/20260202/n7nmyFoe/3500kb/hls/index.m3u8",//4
+					 "https://s6.kkphimplayer6.com/20260209/twayBc1E/3500kb/hls/index.m3u8",//5
+					 "https://s6.kkphimplayer6.com/20260219/BBefkg23/3500kb/hls/index.m3u8",//6
+					 "https://s6.kkphimplayer6.com/20260223/SJ5Idpli/3500kb/hls/index.m3u8",//7
+					 "https://s6.kkphimplayer6.com/20260303/Pctm1GFf/3500kb/hls/index.m3u8",//8
+					 "https://s6.kkphimplayer6.com/20260311/M1C9Z1r4/3500kb/hls/index.m3u8",//9
+					 "https://s6.kkphimplayer6.com/20260316/5xAAt0cT/3500kb/hls/index.m3u8",//10
+					 "https://s6.kkphimplayer6.com/20260323/zDg9lG6G/3500kb/hls/index.m3u8",//11
+					 "https://s6.kkphimplayer6.com/20260330/tmCAms9a/3500kb/hls/index.m3u8"//12
 					]
 			    }
 		       ]
