@@ -280,6 +280,24 @@ window.PLAYLISTS = [
 					 "https://s6.kkphimplayer6.com/20260316/5xAAt0cT/3500kb/hls/index.m3u8",//10
 					 "https://s6.kkphimplayer6.com/20260323/zDg9lG6G/3500kb/hls/index.m3u8",//11
 					 "https://s6.kkphimplayer6.com/20260330/tmCAms9a/3500kb/hls/index.m3u8"//12
+					 ]
+				 },
+				  {
+					title: "Kotaro sống một mình",
+                    cover: "https://static.fdrive.vip/storage/images/kotaro-song-mot-minh-thumbnail-UAruB6.webp",
+					embed: true,
+                    episodes: [	
+					 "https://s6.kkphimplayer6.com/20260125/FIU3fFAH/3500kb/hls/index.m3u8",//1
+					 "https://s6.kkphimplayer6.com/20260125/wxkPp9zg/3500kb/hls/index.m3u8",//2
+					 "https://s6.kkphimplayer6.com/20260125/uQ4MKTqk/3500kb/hls/index.m3u8",//3
+					 "https://s6.kkphimplayer6.com/20260125/e1bpUY7O/3500kb/hls/index.m3u8",//4
+					 "https://s6.kkphimplayer6.com/20260125/hqd4JMpe/3500kb/hls/index.m3u8",//5
+					 "https://s6.kkphimplayer6.com/20260125/3bqzTLfQ/3500kb/hls/index.m3u8",//6
+					 "https://s6.kkphimplayer6.com/20260125/qFVlt7ii/3500kb/hls/index.m3u8",//7
+					 "https://s6.kkphimplayer6.com/20260125/BghRUCc7/3500kb/hls/index.m3u8",//8
+					 "https://s6.kkphimplayer6.com/20260125/FCMtEuwH/3500kb/hls/index.m3u8",//9
+					 "https://s6.kkphimplayer6.com/20260125/wTOUYBDw/3500kb/hls/index.m3u8"//10
+						
 					]
 			    }
 		       ]
