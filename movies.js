@@ -145,12 +145,14 @@ window.PLAYLISTS = [
 	    {
 	    title: "nhóc trùm 1",
 		link: "https://b.cdnx1.tech/playlists/vs_19841/clean.m3u8?v=1789486514",
-		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg"
+		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg",
+		embed: true
 	   },
 	    {
 	     title: "nhóc trùm 2",
 		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
-		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg"
+		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg",
+		 embed: true
        }
 	  ]
      },
@@ -185,22 +187,26 @@ window.PLAYLISTS = [
 		      {
 	             title: "Minecraft",
 		         link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
-		         cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg"
+		         cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg",
+				 embed: true
 			  },
 	           {
 	             title: "bí đau luyện rồng",
 		         link: "https://b.cdnx1.tech/playlists/vs_230127/clean.m3u8?v=1789966341",
-		         cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg"
+		         cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg",
+				 embed: true
 			  },
 	           {
 	             title: "Cô Bé Chiến Binh",
 		         link: "https://b.cdnx1.tech/playlists/vs_136427/clean.m3u8?v=1790058807",
-		         cover: "https://image.tmdb.org/t/p/original/tpZdjnoJ6Z3NsSxI6HjAIggrcEv.jpg"
+		         cover: "https://image.tmdb.org/t/p/original/tpZdjnoJ6Z3NsSxI6HjAIggrcEv.jpg",
+				 embed: true
 			  },
 	           {
 	             title: "Quái Vật Nhỏ Núi Lãng Lãng (Tiểu Yêu Quái Núi Lãng Lãng)",
 		         link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
-		         cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg"
+		         cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
+				 embed: true
 			   }
 			  ]
 		     },
