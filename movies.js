@@ -280,7 +280,16 @@ window.PLAYLISTS = [
 					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022",//10
 					"https://youtu.be/JBAtvLnbc5M",
 					"https://youtu.be/AwswmjMtgOU"
-																							
+					]
+				 },
+				  {
+					title: "mèo béo :)) ",
+                    cover: "https://media.themoviedb.org/t/p/w440_and_h660_face/7J32cHY4oXmvtizpipXPlO29Dhx.jpg",
+					embed: true,
+                    episodes: [	
+					 "https://youtu.be/qUCJlgY-ZTw",//1
+					 "https://youtu.be/KT5Ubxaaw3s"//2
+					 
 					]
 			    }
 		       ]
