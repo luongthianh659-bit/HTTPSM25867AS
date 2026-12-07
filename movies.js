@@ -294,8 +294,6 @@ window.PLAYLISTS = [
 		           cover: "https://image.tmdb.org/t/p/w500/za2EAhBtO08JJw9Q25zKyrY5Jkd.jpg",
 				   embed: true
 					 
-					 
-					]
 			    }
 		       ]
 	          }
