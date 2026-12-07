@@ -277,9 +277,7 @@ window.PLAYLISTS = [
 				    "https://b.cdnx1.tech/playlists/vs_107790/clean.m3u8?v=1789836759",//7
 					"https://b.cdnx1.tech/playlists/vs_107794/clean.m3u8?v=1789836870",//8
 					"https://b.cdnx1.tech/playlists/vs_107796/clean.m3u8?v=1789836944",//9
-					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022",//10
-					"https://youtu.be/JBAtvLnbc5M",
-					"https://youtu.be/AwswmjMtgOU"
+					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022"//10					
 					]
 				 },
 				  {
@@ -288,7 +286,8 @@ window.PLAYLISTS = [
 					embed: true,
                     episodes: [	
 					 "https://youtu.be/qUCJlgY-ZTw",//1
-					 "https://youtu.be/KT5Ubxaaw3s"//2
+					 "https://youtu.be/KT5Ubxaaw3s",//2
+					 "https://youtu.be/7454eGoNXwE"
 					 
 					]
 			    }
