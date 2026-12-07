@@ -278,7 +278,8 @@ window.PLAYLISTS = [
 					"https://b.cdnx1.tech/playlists/vs_107794/clean.m3u8?v=1789836870",//8
 					"https://b.cdnx1.tech/playlists/vs_107796/clean.m3u8?v=1789836944",//9
 					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022",//10
-					"https://youtu.be/JBAtvLnbc5M"
+					"https://youtu.be/JBAtvLnbc5M",
+					"https://youtu.be/AwswmjMtgOU"
 																							
 					]
 			    }
