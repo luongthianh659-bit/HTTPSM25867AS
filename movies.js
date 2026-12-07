@@ -287,6 +287,7 @@ window.PLAYLISTS = [
                     episodes: [	
 					 "https://youtu.be/qUCJlgY-ZTw",//1
 					 "https://youtu.be/KT5Ubxaaw3s"//2
+					 ]
 				},
 	             {
 	               title: "Kẻ Thuần Hóa Yếu Nhất Bắt Đầu Hành Trình Nhặt Rác",
