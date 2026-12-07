@@ -287,6 +287,12 @@ window.PLAYLISTS = [
                     episodes: [	
 					 "https://youtu.be/qUCJlgY-ZTw",//1
 					 "https://youtu.be/KT5Ubxaaw3s"//2
+				},
+	             {
+	               title: "Kẻ Thuần Hóa Yếu Nhất Bắt Đầu Hành Trình Nhặt Rác",
+		           link: "https://youtu.be/QPBgZAKBGh4",
+		           cover: "https://image.tmdb.org/t/p/w500/za2EAhBtO08JJw9Q25zKyrY5Jkd.jpg",
+				   embed: true
 					 
 					 
 					]
