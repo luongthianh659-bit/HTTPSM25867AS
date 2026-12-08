@@ -286,7 +286,8 @@ window.PLAYLISTS = [
 					embed: true,
                     episodes: [	
 					 "https://youtu.be/qUCJlgY-ZTw",//1
-					 "https://youtu.be/KT5Ubxaaw3s"//2
+					 "https://youtu.be/KT5Ubxaaw3s",//2
+					 "https://youtube.com/live/jyJ5gIi2hZA"
 					 ]
 				},
 	             {
