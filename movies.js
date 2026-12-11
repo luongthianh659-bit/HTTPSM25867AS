@@ -277,8 +277,7 @@ window.PLAYLISTS = [
 				    "https://b.cdnx1.tech/playlists/vs_107790/clean.m3u8?v=1789836759",//7
 					"https://b.cdnx1.tech/playlists/vs_107794/clean.m3u8?v=1789836870",//8
 					"https://b.cdnx1.tech/playlists/vs_107796/clean.m3u8?v=1789836944",//9
-					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022",//10	
-					"https://www.youtube.com/live/wQEW-4QejdM"
+					"https://b.cdnx1.tech/playlists/vs_107798/clean.m3u8?v=1789837022"//10	
 					]
 				 },
 				  {
@@ -287,15 +286,17 @@ window.PLAYLISTS = [
 					embed: true,
                     episodes: [	
 					 "https://youtu.be/qUCJlgY-ZTw",//1
-					 "https://youtu.be/KT5Ubxaaw3s",//2
-					 "https://youtube.com/live/jyJ5gIi2hZA"
+					 "https://youtu.be/KT5Ubxaaw3s"//2
 					 ]
-				},
-	             {
-	               title: "Kẻ Thuần Hóa Yếu Nhất Bắt Đầu Hành Trình Nhặt Rác",
-		           link: "https://youtu.be/QPBgZAKBGh4",
-		           cover: "https://image.tmdb.org/t/p/w500/za2EAhBtO08JJw9Q25zKyrY5Jkd.jpg",
-				   embed: true
+				 },
+	              {
+	                title: "Frieren lòng tiếng",
+                    cover: "https://image.tmdb.org/t/p/original/iri7K5jjRtCrNwqZpqFlnEPSKsW.jpg",
+					embed: true,
+                    episodes: [	
+					 "https://youtu.be/IsPpmZpVmNA",//1
+					 "https://youtu.be/3OFiv3c3B3g"//2
+					 ]
 					 
 			    }
 		       ]
