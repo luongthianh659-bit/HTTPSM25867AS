@@ -290,12 +290,39 @@ window.PLAYLISTS = [
 					 ]
 				 },
 	              {
-	                title: "Frieren lòng tiếng",
+	                title: "Frieren S1 lòng tiếng S2 tập 29",
                     cover: "https://image.tmdb.org/t/p/original/iri7K5jjRtCrNwqZpqFlnEPSKsW.jpg",
 					embed: true,
                     episodes: [	
-					 "https://youtu.be/IsPpmZpVmNA",//1
-					 "https://youtu.be/3OFiv3c3B3g"//2
+					 "https://youtu.be/IsPpmZpVmNA?t=0",//1
+					 "https://youtu.be/IsPpmZpVmNA?t=1560",//2
+					 "https://youtu.be/IsPpmZpVmNA?t=3121",//3
+					 "https://youtu.be/IsPpmZpVmNA?t=4591",//4
+					 "https://youtu.be/IsPpmZpVmNA?t=6151",//5
+					 "https://youtu.be/IsPpmZpVmNA?t=7621",//6
+					 "https://youtu.be/IsPpmZpVmNA?t=9091",//7
+					 "https://youtu.be/IsPpmZpVmNA?t=10561",//8
+					 "https://youtu.be/IsPpmZpVmNA?t=12031",//9
+					 "https://youtu.be/IsPpmZpVmNA?t=13502",//10
+					 "https://youtu.be/IsPpmZpVmNA?t=14972",//11
+					 "https://youtu.be/IsPpmZpVmNA?t=16442",//12
+					 "https://youtu.be/IsPpmZpVmNA?t=17912",//13
+					 "https://youtu.be/IsPpmZpVmNA?t=19383",//14
+					 "https://youtu.be/IsPpmZpVmNA?t=20855",//15
+					 "https://youtu.be/IsPpmZpVmNA?t=22324",//16
+					 "https://youtu.be/IsPpmZpVmNA?t=23772",//17
+					 "https://youtu.be/IsPpmZpVmNA?t=25242",//18
+					 "https://youtu.be/IsPpmZpVmNA?t=26712",//19
+					 "https://youtu.be/IsPpmZpVmNA?t=28182",//20
+					 "https://youtu.be/IsPpmZpVmNA?t=29652",//21
+					 "https://youtu.be/IsPpmZpVmNA?t=31122",//22
+					 "https://youtu.be/IsPpmZpVmNA?t=32592",//23
+					 "https://youtu.be/IsPpmZpVmNA?t=34062",//24
+					 "https://youtu.be/IsPpmZpVmNA?t=35532",//25
+					 "https://youtu.be/IsPpmZpVmNA?t=37002",//26
+					 "https://youtu.be/IsPpmZpVmNA?t=38472",//27
+					 "https://youtu.be/IsPpmZpVmNA?t=39942",//28
+					 "https://youtu.be/3OFiv3c3B3g"//29
 					 ]
 					 
 			    }
