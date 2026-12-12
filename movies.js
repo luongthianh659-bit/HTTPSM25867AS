@@ -56,6 +56,38 @@ window.PLAYLISTS = [
 	    title: "Hổ Cánh Cụt Và Biệt Đội Rừng Xanh 2",
 		link: "https://www.bilibili.tv/vi/video/4798951262788608?bstar_from=bstar-web.homepage.recommend.all",
 		cover: "https://phimimg.com/upload/vod/20250527-1/6711988320dce1f643eb90443a4ef499.jpg"
+	  },
+	   {
+        title: "RIO 1",
+        link:  "https://www.bilibili.tv/en/video/4799290147347456?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://lasttimeisawdotcom.wordpress.com/wp-content/uploads/2011/04/rio_25e525a5258725e925b925a625e52598258925e525b925b425e5258d258e25282011252922.jpg?w=800"
+      },
+	  {
+        title: "RIO 2",
+        link:  "https://www.bilibili.tv/en/video/2046182708?bstar_from=bstar-web.homepage.recommend.all",
+        cover: "https://m.media-amazon.com/images/M/MV5BMTgzMDczMDYzNl5BMl5BanBnXkFtZTgwMzk2MDIwMTE@._V1_FMjpg_UX1000_.jpg",
+	  },
+	  {
+	    title: "Đẳng Cấp Thú Cưng 1",
+	    link: "https://www.bilibili.tv/vi/video/4787315997022720?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/ht4Xk1go0LijfsE6ZJ3IaDjvStj.jpg"
+	   },
+	   {
+	    title: "Đẳng Cấp Thú Cưng 2",
+	    link: "https://www.bilibili.tv/vi/video/4787316692359680?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg"
+	   },
+	    {
+	    title: "nhóc trùm 1",
+		link: "https://b.cdnx1.tech/playlists/vs_19841/clean.m3u8?v=1789486514",
+		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg",
+		embed: true
+	   },
+	    {
+	     title: "nhóc trùm 2",
+		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
+		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg",
+		 embed: true 
       }
     ]
   },
@@ -115,44 +147,7 @@ window.PLAYLISTS = [
 	  {
 	    title: "video 24",
 		link: "https://www.bilibili.tv/en/video/4798373627959296?bstar_from=bstar-web.homepage.recommend.all",
-		cover: "https://cdn.myanimelist.net/images/anime/1608/133751l.jpg"
-      }
-    ]
-   },
-  {
-	name: "Phim điện ảnh",
-    movies: [
-      {
-        title: "RIO 1",
-        link:  "https://www.bilibili.tv/en/video/4799290147347456?bstar_from=bstar-web.homepage.recommend.all",
-        cover: "https://lasttimeisawdotcom.wordpress.com/wp-content/uploads/2011/04/rio_25e525a5258725e925b925a625e52598258925e525b925b425e5258d258e25282011252922.jpg?w=800"
-      },
-	  {
-        title: "RIO 2",
-        link:  "https://www.bilibili.tv/en/video/2046182708?bstar_from=bstar-web.homepage.recommend.all",
-        cover: "https://m.media-amazon.com/images/M/MV5BMTgzMDczMDYzNl5BMl5BanBnXkFtZTgwMzk2MDIwMTE@._V1_FMjpg_UX1000_.jpg",
-	  },
-	  {
-	    title: "Đẳng Cấp Thú Cưng 1",
-	    link: "https://www.bilibili.tv/vi/video/4787315997022720?bstar_from=bstar-web.homepage.recommend.all",
-	    cover: "https://image.tmdb.org/t/p/original/ht4Xk1go0LijfsE6ZJ3IaDjvStj.jpg"
-	   },
-	   {
-	    title: "Đẳng Cấp Thú Cưng 2",
-	    link: "https://www.bilibili.tv/vi/video/4787316692359680?bstar_from=bstar-web.homepage.recommend.all",
-	    cover: "https://image.tmdb.org/t/p/original/D6DdrHkSDTLXaxc7EsukUPm3WU.jpg"
-	   },
-	    {
-	    title: "nhóc trùm 1",
-		link: "https://b.cdnx1.tech/playlists/vs_19841/clean.m3u8?v=1789486514",
-		cover: "https://image.tmdb.org/t/p/original/iUB1KXUsaZi1l7v9OK4AZKC29Tz.jpg",
-		embed: true
-	   },
-	    {
-	     title: "nhóc trùm 2",
-		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
-		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg",
-		 embed: true
+		cover: "https://cdn.myanimelist.net/images/anime/1608/133751l.jpg"   
        }
 	  ]
      },
