@@ -108,6 +108,30 @@ window.PLAYLISTS = [
 	    title: "Kẻ cắp Mặt Trăng 4",
 	    link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
 	    cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
+	  },
+	   {
+	    title: "Minecraft",
+		link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
+	    cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg",
+		embed: true
+	  },
+	   {
+	    title: "bí đau luyện rồng",
+		link: "https://b.cdnx1.tech/playlists/vs_230127/clean.m3u8?v=1789966341",
+	    cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg",
+		embed: true
+	  },
+	   {
+	    title: "Cô Bé Chiến Binh",
+	    link: "https://b.cdnx1.tech/playlists/vs_136427/clean.m3u8?v=1790058807",
+		cover: "https://image.tmdb.org/t/p/original/tpZdjnoJ6Z3NsSxI6HjAIggrcEv.jpg",
+		embed: true
+	   },
+	    {
+	    title: "Quái Vật Nhỏ Núi Lãng Lãng (Tiểu Yêu Quái Núi Lãng Lãng)",
+		link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
+	    cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
+		embed: true
       }
     ]
   },
@@ -168,35 +192,7 @@ window.PLAYLISTS = [
 	    title: "video 24",
 		link: "https://www.bilibili.tv/en/video/4798373627959296?bstar_from=bstar-web.homepage.recommend.all",
 		cover: "https://cdn.myanimelist.net/images/anime/1608/133751l.jpg"   
-       }
-	  ]
-     },
-     {
-	        name: "Phim Chiếu rạp",
-		    movies:[
-		      {
-	             title: "Minecraft",
-		         link: "https://b.cdnx1.tech/playlists/vs_235462/clean.m3u8?v=1789973319",
-		         cover: "https://image.tmdb.org/t/p/original/wRrGBv4uNofBVyShxfS0iugbcm8.jpg",
-				 embed: true
-			  },
-	           {
-	             title: "bí đau luyện rồng",
-		         link: "https://b.cdnx1.tech/playlists/vs_230127/clean.m3u8?v=1789966341",
-		         cover: "https://image.tmdb.org/t/p/original/cLq0IEiC7vvb013UbsCLhS5puX.jpg",
-				 embed: true
-			  },
-	           {
-	             title: "Cô Bé Chiến Binh",
-		         link: "https://b.cdnx1.tech/playlists/vs_136427/clean.m3u8?v=1790058807",
-		         cover: "https://image.tmdb.org/t/p/original/tpZdjnoJ6Z3NsSxI6HjAIggrcEv.jpg",
-				 embed: true
-			  },
-	           {
-	             title: "Quái Vật Nhỏ Núi Lãng Lãng (Tiểu Yêu Quái Núi Lãng Lãng)",
-		         link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
-		         cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
-				 embed: true
+       
 			   }
 			  ]
 		     },
