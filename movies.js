@@ -88,6 +88,26 @@ window.PLAYLISTS = [
 		 link: "https://b.cdnx1.tech/playlists/vs_109521/clean.m3u8?v=1789840265",
 		 cover: "https://image.tmdb.org/t/p/original/vZbhUmUZ386bhApZ552SCocTqXJ.jpg",
 		 embed: true 
+	   },
+		{	  
+		title: "Kẻ cắp Mặt Trăng 1",
+		link: "https://www.bilibili.tv/vi/video/2001682952?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "http://www.impawards.com/2010/posters/despicable_me_ver11.jpg"
+	   },
+	    {
+        title: "Kẻ cắp Mặt Trăng 2",
+	    link: "https://www.bilibili.tv/vi/video/2045988877?bstar_from=bstar-web.homepage.recommend.all",
+		cover: "http://www.impawards.com/2010/posters/despicable_me_ver8.jpg"
+       },
+	    {
+	    title: "Kẻ cắp Mặt Trăng 3",
+		link: "https://www.bilibili.tv/vi/video/2009755442?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/kVfJLQam4Bpi2kTp7kSetedviIP.jpg"
+	  },
+	   {
+	    title: "Kẻ cắp Mặt Trăng 4",
+	    link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
+	    cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
       }
     ]
   },
@@ -151,32 +171,7 @@ window.PLAYLISTS = [
        }
 	  ]
      },
-    {
-		name: "Minions Kẻ cắp Mặt Trăng",
-		movies:[
-		  {
-			 title: "Kẻ cắp Mặt Trăng 1",
-			 link: "https://www.bilibili.tv/vi/video/2001682952?bstar_from=bstar-web.homepage.recommend.all",
-			 cover: "http://www.impawards.com/2010/posters/despicable_me_ver11.jpg"
-			},
-	        {
-	          title: "Kẻ cắp Mặt Trăng 2",
-		      link: "https://www.bilibili.tv/vi/video/2045988877?bstar_from=bstar-web.homepage.recommend.all",
-		      cover: "http://www.impawards.com/2010/posters/despicable_me_ver8.jpg"
-            },
-	        {
-	          title: "Kẻ cắp Mặt Trăng 3",
-		      link: "https://www.bilibili.tv/vi/video/2009755442?bstar_from=bstar-web.homepage.recommend.all",
-		      cover: "https://image.tmdb.org/t/p/original/kVfJLQam4Bpi2kTp7kSetedviIP.jpg"
-		    },
-	        {
-	          title: "Kẻ cắp Mặt Trăng 4",
-		      link: "https://www.bilibili.tv/vi/video/4800262889937920?bstar_from=bstar-web.homepage.recommend.all",
-		      cover: "https://image.tmdb.org/t/p/original/lYr8DyAz9HeQX4ZFOhYWEYwKe2h.jpg"
-			}
-		   ]
-		  },
-	     {
+     {
 	        name: "Phim Chiếu rạp",
 		    movies:[
 		      {
