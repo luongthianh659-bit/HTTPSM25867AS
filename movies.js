@@ -287,12 +287,12 @@ window.PLAYLISTS = [
 	             ]
                },
                {
-	                   name: "Phim điện ảnh",
+	                   name: "Phim hay netflix",
 		               movies:[
 		                   {
-	                          title: "kể ẩn Dật",
-		                      link: "https://b.cdnx1.tech/playlists/vs_157855/clean.m3u8?v=1790087244",
-		                      cover: "https://image.tmdb.org/t/p/original/nkkjlrQLZiRn82QG4KSMBA5VWAZ.jpg",
+	                          title: "Lâu Đài Bay Của Pháp Sư Howl",
+		                      link: "https://b.cdnx1.tech/playlists/vs_78276/clean.m3u8?v=1789700530",
+		                      cover: "https://image.tmdb.org/t/p/original/jEa7VIZvKYr3iACvcfNqGWDUIun.jpg",
 			                  embed: true
 					 
 			    }
