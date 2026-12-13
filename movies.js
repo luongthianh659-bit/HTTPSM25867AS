@@ -15,7 +15,7 @@
 //     }
 window.PLAYLISTS = [
   {
-    name: "Danh sách 1",
+    name: "phim hoạt hình",
     movies: [
       {
         title: "Video Flow lạc trôi",
