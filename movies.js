@@ -303,6 +303,26 @@ window.PLAYLISTS = [
 					  "https://s3.phim1280.tv/20240611/SzHYxx5s/2000kb/hls/index.m3u8",//12
 					  "https://s3.phim1280.tv/20240611/ytdekpBF/2000kb/hls/index.m3u8"//13
 					  ]
+				  },
+				   {
+					 title: "Nàng Búp Bê Thử Đồ Của Tôi Biết Yêu",
+                     cover: "https://image.tmdb.org/t/p/original/cmirHUaTxbpQF8zvMAeYhRxBZDo.jpg",
+				     embed: true,
+                     episodes: [
+					  "https://b.cdnx1.tech/playlists/vs_121772/clean.m3u8?v=1789860980",//1
+                      "https://b.cdnx1.tech/playlists/vs_121773/clean.m3u8?v=1789860948",//2
+                      "https://b.cdnx1.tech/playlists/vs_121774/clean.m3u8?v=1789860970",//3
+                      "https://b.cdnx1.tech/playlists/vs_121775/clean.m3u8?v=1789860476",//4
+                      "https://b.cdnx1.tech/playlists/vs_121776/clean.m3u8?v=1789860541",//5
+                      "https://b.cdnx1.tech/playlists/vs_121777/clean.m3u8?v=1789860554",//6
+                      "https://b.cdnx1.tech/playlists/vs_121778/clean.m3u8?v=1789860571",//7
+                      "https://b.cdnx1.tech/playlists/vs_121779/clean.m3u8?v=1789860621",//8
+                      "https://b.cdnx1.tech/playlists/vs_121780/clean.m3u8?v=1789860625",//9
+                      "https://b.cdnx1.tech/playlists/vs_121781/clean.m3u8?v=1789860641",//10
+                      "https://b.cdnx1.tech/playlists/vs_121782/clean.m3u8?v=1789860672",//11
+                      "https://b.cdnx1.tech/playlists/vs_115368/clean.m3u8?v=1789851095"//12
+					  ]
+
 					 
 			       }
 	             ]
