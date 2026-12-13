@@ -287,6 +287,17 @@ window.PLAYLISTS = [
 					 "https://youtu.be/IsPpmZpVmNA",//1
 					 "https://youtu.be/3OFiv3c3B3g"//2
 					 ]
+			       }
+	             ]
+               },
+               {
+	                   name: "Phim điện ảnh",
+		               movies:[
+		                   {
+	                          title: "kể ẩn Dật",
+		                      link: "https://b.cdnx1.tech/playlists/vs_157855/clean.m3u8?v=1790087244",
+		                      cover: "https://image.tmdb.org/t/p/original/nkkjlrQLZiRn82QG4KSMBA5VWAZ.jpg",
+			                  embed: true
 					 
 			    }
 		       ]
