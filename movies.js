@@ -282,6 +282,7 @@ window.PLAYLISTS = [
                     episodes: [	
 					 "https://youtu.be/IsPpmZpVmNA",//1
 					 "https://youtu.be/3OFiv3c3B3g"//2
+					 ]
 				  },  
 				   {
 				     title: "Hori-san Và Miyamura-kun",
