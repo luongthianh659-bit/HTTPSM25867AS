@@ -294,6 +294,12 @@ window.PLAYLISTS = [
 		                      link: "https://b.cdnx1.tech/playlists/vs_78276/clean.m3u8?v=1789700530",
 		                      cover: "https://image.tmdb.org/t/p/original/jEa7VIZvKYr3iACvcfNqGWDUIun.jpg",
 			                  embed: true
+						   },
+						    {
+							  title: "Mộ đom đốm",
+		                      link: "https://s6.kkphimplayer6.com/20250906/ZwJb9uc5/3500kb/hls/index.m3u8",
+		                      cover: "https://kenh14cdn.com/203336854389633024/2025/1/7/46430911019184001820034381159483310087651824n-17362448185131654208583-1736258131196-17362581313381152880962.jpg",
+			                  embed: true
 					 
 			    }
 		       ]
