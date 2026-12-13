@@ -276,13 +276,33 @@ window.PLAYLISTS = [
 					 ]
 				 },
 	              {
-	                title: "Frieren S1 lòng tiếng S2 tập 29",
+	                title: "Frieren S1 lòng tiếng S2",
                     cover: "https://image.tmdb.org/t/p/original/iri7K5jjRtCrNwqZpqFlnEPSKsW.jpg",
 					embed: true,
                     episodes: [	
 					 "https://youtu.be/IsPpmZpVmNA",//1
 					 "https://youtu.be/3OFiv3c3B3g"//2
-					 ]
+				  },  
+				   {
+				     title: "Hori-san Và Miyamura-kun",
+                     cover: "https://image.tmdb.org/t/p/original/917VL7zHTaltnEBDrKWVITTsvLy.jpg",
+				     embed: true,
+                     episodes: [	
+					  "https://s3.phim1280.tv/20240611/BnHzAIAs/2000kb/hls/index.m3u8",//1
+					  "https://s3.phim1280.tv/20240611/FTf4RBah/2000kb/hls/index.m3u8",//2
+					  "https://s3.phim1280.tv/20240611/IbdHZCZl/2000kb/hls/index.m3u8",//3
+					  "https://s3.phim1280.tv/20240611/ZpWUfe4j/2000kb/hls/index.m3u8",//4
+					  "https://s3.phim1280.tv/20240611/7HgB0ZOM/2000kb/hls/index.m3u8",//5
+					  "https://s3.phim1280.tv/20240611/WpaAu0yK/2000kb/hls/index.m3u8",//6
+				      "https://s3.phim1280.tv/20240611/rQxo773v/2000kb/hls/index.m3u8",//7
+                      "https://s3.phim1280.tv/20240611/4DuxfOYA/2000kb/hls/index.m3u8",//8
+				      "https://s3.phim1280.tv/20240611/hsECFzyN/2000kb/hls/index.m3u8",//9
+					  "https://s3.phim1280.tv/20240611/TtyojFIJ/2000kb/hls/index.m3u8",//10
+					  "https://s3.phim1280.tv/20240611/g6IubHj7/2000kb/hls/index.m3u8",//11
+					  "https://s3.phim1280.tv/20240611/SzHYxx5s/2000kb/hls/index.m3u8",//12
+					  "https://s3.phim1280.tv/20240611/ytdekpBF/2000kb/hls/index.m3u8"//13
+					  ]
+					 
 			       }
 	             ]
                },
@@ -300,29 +320,7 @@ window.PLAYLISTS = [
 		                      link: "https://s6.kkphimplayer6.com/20250906/ZwJb9uc5/3500kb/hls/index.m3u8",
 		                      cover: "https://kenh14cdn.com/203336854389633024/2025/1/7/46430911019184001820034381159483310087651824n-17362448185131654208583-1736258131196-17362581313381152880962.jpg",
 			                  embed: true
-						   },
-						    {
-							  title: "Hori-san Và Miyamura-kun",
-                              cover: "https://image.tmdb.org/t/p/original/917VL7zHTaltnEBDrKWVITTsvLy.jpg",
-					          embed: true,
-                              episodes: [	
-							   "https://s3.phim1280.tv/20240611/BnHzAIAs/2000kb/hls/index.m3u8",//1
-							   "https://s3.phim1280.tv/20240611/FTf4RBah/2000kb/hls/index.m3u8",//2
-							   "https://s3.phim1280.tv/20240611/IbdHZCZl/2000kb/hls/index.m3u8",//3
-							   "https://s3.phim1280.tv/20240611/ZpWUfe4j/2000kb/hls/index.m3u8",//4
-							   "https://s3.phim1280.tv/20240611/7HgB0ZOM/2000kb/hls/index.m3u8",//5
-							   "https://s3.phim1280.tv/20240611/WpaAu0yK/2000kb/hls/index.m3u8",//6
-							   "https://s3.phim1280.tv/20240611/rQxo773v/2000kb/hls/index.m3u8",//7
-                               "https://s3.phim1280.tv/20240611/4DuxfOYA/2000kb/hls/index.m3u8",//8
-							   "https://s3.phim1280.tv/20240611/hsECFzyN/2000kb/hls/index.m3u8",//9
-							   "https://s3.phim1280.tv/20240611/TtyojFIJ/2000kb/hls/index.m3u8",//10
-							   "https://s3.phim1280.tv/20240611/g6IubHj7/2000kb/hls/index.m3u8",//11
-							   "https://s3.phim1280.tv/20240611/SzHYxx5s/2000kb/hls/index.m3u8",//12
-							   "https://s3.phim1280.tv/20240611/ytdekpBF/2000kb/hls/index.m3u8",//13
-							   ]
-								  
-							   
-					 
+						   			 
 			    }
 		       ]
 	          }
