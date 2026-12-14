@@ -144,6 +144,12 @@ window.PLAYLISTS = [
 		  link: "https://b.cdnx1.tech/playlists/vs_194453/clean.m3u8?v=1789900820",
 		  cover: "https://image.tmdb.org/t/p/original/tkLzhBdYkGAzEwoD5S9qepucGxB.jpg",
 		  embed: true
+		},
+		 {
+		  title: "Huyền Thoại La Tiểu Hắc ", 
+		  link: "https://www.bilibili.tv/vi/video/4799335109892608?bstar_from=bstar-web.homepage.recommend.all",
+		  cover: "https://media.themoviedb.org/t/p/w440_and_h660_face/mp1SBefLi5ZAcLq70jg1j3nDmM1.jpg"
+		  
 		
       }
     ]
