@@ -132,6 +132,12 @@ window.PLAYLISTS = [
 		link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
 	    cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
 		embed: true
+	   },
+		{
+		 title: "chú chuột đầu bếp",
+		 link: "https://s5.phim1280.tv/20250327/8Y3G878n/3000kb/hls/index.m3u8",
+		 cover: "https://image.tmdb.org/t/p/original/rkrU5jFUJ02NAxoU2GVdWsd1Hh6.jpg",
+		 embed: true
       }
     ]
   },
