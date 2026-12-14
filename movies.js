@@ -129,7 +129,7 @@ window.PLAYLISTS = [
 	   },
 	    {
 	    title: "Quái Vật Nhỏ Núi Lãng Lãng (Tiểu Yêu Quái Núi Lãng Lãng)",
-		link: "https://b.cdnx1.tech/playlists/vs_131918/clean.m3u8?v=1790053676",
+		link: "https://b.cdnx1.tech/playlists/vs_65161/clean.m3u8?v=1789685218",
 	    cover: "https://image.tmdb.org/t/p/original/5Xtwoju2GOlgXRkEtPO2BA5WNTw.jpg",
 		embed: true
 	   },
