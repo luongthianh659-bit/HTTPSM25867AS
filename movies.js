@@ -138,6 +138,13 @@ window.PLAYLISTS = [
 		 link: "https://s5.phim1280.tv/20250327/8Y3G878n/3000kb/hls/index.m3u8",
 		 cover: "https://image.tmdb.org/t/p/original/rkrU5jFUJ02NAxoU2GVdWsd1Hh6.jpg",
 		 embed: true
+	    },
+		 {
+		  title: "Tuyệt Chủng", 
+		  link: "https://b.cdnx1.tech/playlists/vs_194453/clean.m3u8?v=1789900820",
+		  cover: "https://image.tmdb.org/t/p/original/tkLzhBdYkGAzEwoD5S9qepucGxB.jpg",
+		  embed: true
+		
       }
     ]
   },
