@@ -149,6 +149,12 @@ window.PLAYLISTS = [
 		  title: "Huyền Thoại La Tiểu Hắc ", 
 		  link: "https://www.bilibili.tv/vi/video/4799335109892608?bstar_from=bstar-web.homepage.recommend.all",
 		  cover: "https://media.themoviedb.org/t/p/w440_and_h660_face/mp1SBefLi5ZAcLq70jg1j3nDmM1.jpg"
+		},
+		 {
+		  title: "STORKS", 
+		  link: "https://auraflixproxy.auraflix.vip/api/nguonc/m3u8?url=https%3A%2F%2Fembed2.streamc.xyz%2Fembed.php%3Fhash%3D62f706d3e2ec97f88a4f85d08911cc7a",
+		  cover: "https://image.tmdb.org/t/p/original/UeS7i1w5C3As8obe1w8UNcSFT9.jpg",
+		  embed: true
 		  
 		
       }
