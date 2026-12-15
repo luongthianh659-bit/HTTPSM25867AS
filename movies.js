@@ -155,6 +155,12 @@ window.PLAYLISTS = [
 		  link: "https://auraflixproxy.auraflix.vip/api/nguonc/m3u8?url=https%3A%2F%2Fembed2.streamc.xyz%2Fembed.php%3Fhash%3D62f706d3e2ec97f88a4f85d08911cc7a",
 		  cover: "https://image.tmdb.org/t/p/original/UeS7i1w5C3As8obe1w8UNcSFT9.jpg",
 		  embed: true
+		},
+		 {
+		  title: "người đẹp tóc mây", 
+		  link: "https://b.cdnx1.tech/playlists/vs_65071/clean.m3u8?v=1789685821",
+		  cover: "https://image.tmdb.org/t/p/original/xrHDuxSpy1KXwwomsQwuTpqn929.jpg",
+		  embed: true
 		  
 		
       }
