@@ -371,6 +371,17 @@ window.PLAYLISTS = [
                       "https://b.cdnx1.tech/playlists/vs_121782/clean.m3u8?v=1789860672",//11
                       "https://b.cdnx1.tech/playlists/vs_115368/clean.m3u8?v=1789851095"//12
 					  ]
+				   },
+					{ 
+					  title: "Vào Ma Giới rồi đấy! Iruma-kun", 
+		              cover: "https://phimimg.com/upload/vod/20240615-1/e689dba1b6770913d941fa0c0951d5c7.jpg",
+		              embed: true,
+					  episodes: [
+					   "https://youtu.be/xZoq1A-Fq68?si=ZSPax0KNRpZ4ysZt",//s1
+					   "https://youtu.be/kGz65uYmkCQ?si=JmCELFymMFJDQjDD",//s2
+					   "https://youtu.be/-2EWMwcdYDI?si=Xd6LA-dEmrSZyrnd",//s3
+					   "https://youtu.be/36ECgehwA5k?si=rsl_VEXTsQpxaoKY"//s4
+					   ]
 
 					 
 			       }
