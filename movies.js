@@ -158,7 +158,7 @@ window.PLAYLISTS = [
 		},
 		 {
 		  title: "người đẹp tóc mây", 
-		  link: "https://v12.streamvsmov.com/api/6bc1fe2a-390a-40df-b38d-3bd373cb4f81/master.m3u8",
+		  link: "https://b.cdnx1.tech/playlists/vs_70769/clean.m3u8?v=1789666099",
 		  cover: "https://image.tmdb.org/t/p/original/xrHDuxSpy1KXwwomsQwuTpqn929.jpg",
 		  embed: true
 		  
