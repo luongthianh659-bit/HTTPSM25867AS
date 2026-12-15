@@ -160,7 +160,25 @@ window.PLAYLISTS = [
 		  title: "người đẹp tóc mây", 
 		  link: "https://b.cdnx1.tech/playlists/vs_70769/clean.m3u8?v=1789666099",
 		  cover: "https://image.tmdb.org/t/p/original/xrHDuxSpy1KXwwomsQwuTpqn929.jpg",
-		  embed: true
+		  embed: true 
+		 },
+		  {
+		   title: "Vươn tới cung trăng", 
+		   link: "https://s2.phim1280.tv/20230908/qFbAmUNg/2000kb/hls/index.m3u8",
+		   cover: "https://image.tmdb.org/t/p/original/lG0TF0wj1n9p9CPy5xlIUIkF56a.jpg",
+		   embed: true
+		  },
+		   {
+	        title: "Cô bé Ponyo", 
+		    link: "https://b.cdnx1.tech/playlists/vs_57462/clean.m3u8?v=1789649738",
+		    cover: "https://image.tmdb.org/t/p/original/lOKW7Z6HkY2iVNq5kTvAIlhOWN1.jpg",
+		    embed: true
+		   },
+		    {
+			 title: "bột biểu", 
+		     link: "https://s6.kkphimplayer6.com/20260410/gM6nw9Wc/3500kb/hls/index.m3u8",
+		     cover: "https://image.tmdb.org/t/p/original/e500bc4RlVRHCGnFq6B66hvt0kP.jpg",
+		     embed: true
 		  
 		
       }
